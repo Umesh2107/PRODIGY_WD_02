@@ -1,0 +1,72 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1f1c2c, #928dab); /* Soft purple/black gradient */
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 40px;
+  border-radius: 15px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+h1 {
+  color: #ffffff;
+  font-size: 36px;
+  text-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+#display {
+  font-size: 60px;
+  margin: 20px 0;
+  color: #d2d1ff;
+  text-shadow: 0 0 15px rgba(210,209,255,0.6);
+}
+
+.buttons button {
+  font-size: 18px;
+  padding: 12px 24px;
+  margin: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.3);
+  transition: 0.3s ease;
+}
+
+.buttons button:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: scale(1.05);
+}
+
+#laps {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+#laps li {
+  font-size: 18px;
+  padding: 6px;
+  margin: 5px 0;
+  background: rgba(255,255,255,0.15);
+  border-radius: 6px;
+  backdrop-filter: blur(5px);
+  color: #e7e7ff;
+}
+  
